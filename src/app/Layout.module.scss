@@ -1,0 +1,18 @@
+@import '../styles/variables.module';
+
+.body {
+  width: 100%;
+}
+
+.imgBg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  background-image: url("../images/img-bg.png");
+  background-repeat: no-repeat;
+  background-position: top;
+  pointer-events: none;
+  z-index: -1;
+}

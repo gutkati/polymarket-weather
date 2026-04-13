@@ -1,0 +1,44 @@
+//fonts
+
+$font-body: Inter Tight, sans-serif, Helvetica;
+$font-matrix: 'Courier New', monospace;
+
+//colors
+$main-bg1: #1B2C3E;
+$main-bg2: #6EABAE;
+$main-bg3: #B0C4C5;
+$body-bg-linear: linear-gradient(180deg, $main-bg1 0%, $main-bg2 45%, $main-bg3 100%);
+$main-bg-linear: linear-gradient(90deg, rgba(255,255,255,0.5) 32%, rgba(255,255,255,0.2) 100%);
+
+$text-color: #EFFDFF;
+$text-color-dark: #072732;
+
+$text-color-peach: #FCB144;
+$color-peach-active: #F9B95C;
+
+$btn-color-peach: #FCB144;
+$btn-auth: #EE101C;
+$btn-auth-dark: #5E050A;
+
+
+$nav-green-light: #163F21;
+$nav-green-dark: #051610;
+$border-btn-color: #fff;
+$border-modal-color: #dce1e6;
+$border-modal-color-active: #aeafb5;
+
+$cancel-btn-color: #dce1e6;
+$cancel-btn-color-hover: #cacad1;
+
+$comment-btn-color: #8bc86a;
+$comment-btn-color-hover: #80ba62;
+
+$btn-hover-peach: #FCB144;
+$box-shadow-dark: 0 0 16px rgba(2, 2, 2, 0.7);
+//$box-shadow-green: 0 0 10px rgba($text-color-light-green, 0.8),
+//0 4px 6px rgba(0, 0, 0, 0.1);
+
+$loader-color: #02BF02;
+
+$border-color: #7cff00;
+//box-shadow: 0 0 10px rgba(124, 255, 0, 0.6);

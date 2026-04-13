@@ -1,0 +1,90 @@
+@import '../styles/variables.module';
+
+.page {
+  width: 95%;
+  height: 100%;
+  padding: 40px 10px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  .header {
+    width: 100%;
+    display: flex;
+
+    .title {
+      font-size: 36px;
+      text-transform: uppercase;
+      flex: 1;
+      text-align: center;
+    }
+  }
+
+  .main {
+    width: 100%;
+    min-height: 670px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+    margin: 40px 0 20px 0;
+    background: $main-bg-linear;
+    //filter: blur(10px);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 1px solid rgba(250, 250, 250, 0.4);
+    box-shadow: inset 0 4px 31px 6px rgba(250, 250, 250, .15),
+    0 6px 20px 4px rgba(0, 0, 0, .2);
+
+    .containerDate {
+      padding: 10px;
+    }
+
+    .containerGraphics {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+
+      .btn {
+        width: 36px;
+        height: 36px;
+        background-size: 36px;
+        background-position: center;
+        background-repeat: no-repeat;
+        transition: all .2s ease;
+        cursor: pointer;
+      }
+
+      .btnPrev {
+        background-image: url("../images/btn-prev.png");
+
+        &:hover {
+          background-image: url("../images/btn-prev-hover.png");
+        }
+      }
+
+      .btnNext {
+        background-image: url("../images/btn-next.png");
+
+        &:hover {
+          background-image: url("../images/btn-next-hover.png");
+        }
+      }
+
+      .fieldGraphics {
+        flex: 1;
+        min-height: 442px;
+        background-color: rgba(250, 250, 250, .8);
+        border: 1px solid rgba(250, 250, 250, .9);
+        border-radius: 20px;
+        box-shadow: inset 0 4px 31px 6px rgba(250, 250, 250, .15);
+        backdrop-filter: blur(20px);
+        padding: 16px;
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+@import "../../node_modules/tailwindcss";
+@import 'variables.module';
+
+html,
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+}
+
+body {
+  background: $body-bg-linear; // сначала исправьте переменную с linear-gradient()
+  font-family: $font-body;
+  color: $text-color;
+  letter-spacing: 1px;
+  font-weight: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  //padding: 10px 20px 20px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
